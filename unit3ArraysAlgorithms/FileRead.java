@@ -30,7 +30,7 @@ public class FileRead {
         }
     }
 
-public static void main(String[] args) throws Exception{
-    FileRead file= new FileRead(filename: "sleep.csv");
+    public static void main(String[] args) throws Exception {
+        FileRead file = new FileRead("sleep.csv");
     }
 }

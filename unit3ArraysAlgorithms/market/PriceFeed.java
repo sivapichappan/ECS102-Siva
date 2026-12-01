@@ -20,7 +20,7 @@ import java.util.Scanner;
 
 public class PriceFeed
 {
-    private static final String API_KEY = "dc05f5pr01qs4ks327ngdc05f5pr01qs4ks327o0";
+    private static final String API_KEY = System.getenv("API_KEY");
     private static final int POLL_MS = 2000;   // one request every 2 seconds (free limit: 60 per minute per key)
 
     private String symbol;
